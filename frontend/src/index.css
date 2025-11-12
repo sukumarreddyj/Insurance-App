@@ -1,0 +1,95 @@
+/* index.css */
+
+/* Reset / base */
+body, h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+}
+
+/* Layout wrapper */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* Buttons */
+button {
+  padding: 8px 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+}
+button.primary {
+  background: royalblue;
+  color: white;
+}
+button.secondary {
+  background: #eee;
+}
+
+/* Inputs */
+input {
+  padding: 8px;
+  width: 100%;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+/* Headings */
+.page-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* Step wizard indicator */
+.step-indicator {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.step {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+.step-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.step.active .step-circle {
+  background: royalblue;
+  color: white;
+}
+.step.done .step-circle {
+  background: green;
+  color: white;
+}
+.step-line {
+  flex: 1;
+  height: 2px;
+  background: #ccc;
+  margin: 0 8px;
+}
